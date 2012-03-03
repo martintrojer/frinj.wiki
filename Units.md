@@ -26,3 +26,7 @@ Prefixes are units-les factors that are multiplied to the units. There are 2 kin
 * `:kilobit` is 1000 of unit bits
 
 Note that only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-cent-meter
+
+# Units
+
+Most of the units come in both singular and plural form. So `:meter` and `:meters` is the same.
