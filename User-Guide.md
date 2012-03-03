@@ -6,6 +6,14 @@ Frinj values (or numbers) are slightly different from normal Clojure ones. They 
 
 One of the main goals Frinj is to marry Clojure idiomatic calculations with the fluent syntax provided by Frink. To do thus, the frinj.calc namespace provides some helper functions to easilly build and convert fjv's. The main function for this purpose is simply called `fj`.
 
+## operators
+
+```
+Action            *       /       +       -      ^          =        <        >           1/  
+(ns frinj.core)   fj-mul  fj-div  fj-add  fj-sub fj-int-pow fj-equal fj-less  fj-greater  fj-inverse
+(ns frinj.calc)   f*      f_      f+      f-     f**        f=       f< (f<=) f> (f>=)
+```
+
 ## fj
 
 fj takes a parameter list which consist of numbers, units and operators. Here is some examples
