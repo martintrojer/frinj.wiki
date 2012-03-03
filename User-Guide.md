@@ -6,7 +6,9 @@ Frinj values (or numbers) are slightly different from normal Clojure ones. They 
 
 One of the main goals Frinj is to marry Clojure idiomatic calculations with the fluent syntax provided by Frink. To do thus, the frinj.calc namespace provides some helper functions to easilly build and convert fjv's. The main function for this purpose is simply called `fj`.
 
-## operators
+## Operators
+
+Frinj comes with a standard set of operators for fjv's. The are implemented in the frinj.core namespace, and given a shorter name in the frinj.calc namespace.
 
 ```
 Action            *       /       +       -      ^          =        <        >           1/  
