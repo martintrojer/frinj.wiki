@@ -54,4 +54,14 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 
 ## dates
 
+`fj` have a specific operator for expressing dates, `:#yyyy-MM-dd`. This will be converted to a value of units "s" representing the number of seconds since EPOC.
+
+`(f- (fj :#2001-06-30) (fj :#2000-12-31))` give the time delta between those two dates
+
+The operator `:#now` gives the current time.
+
+Finally there is a special function for transforming a the fjv back to a date string; `to-date`
+
+`(to-date (fj :#2001-06-30))`
+
 ## implicit inversion
