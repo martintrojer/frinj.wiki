@@ -4,6 +4,7 @@ All fjv's are always normalised to fundamental units to make it possible to add,
 
 # Fundamentals
 
+```
 * length              m     meter
 * mass                kg    kilogram
 * time                s	    second
@@ -13,6 +14,7 @@ All fjv's are always normalised to fundamental units to make it possible to add,
 * temperature         K	    Kelvin
 * information         bit   bit
 * currency            USD   U.S. dollar
+```
 
 # Prefixes
 
@@ -20,5 +22,7 @@ Prefixes are units-les factors that are multiplied to the units. There are 2 kin
 
 * `:cm` is prefix c + unit m. Being 1/100 * m
 
-* ':kilo' is a standalone prefix of value 1000
-* ':kilobit' is 1000 of unit bits
+* `:kilo` is a standalone prefix of value 1000
+* `:kilobit` is 1000 of unit bits
+
+Note that only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-cent-meter
