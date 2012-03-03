@@ -11,9 +11,9 @@ One of the main goals Frinj is to marry Clojure idiomatic calculations with the 
 Frinj comes with a standard set of operators for fjv's. The are implemented in the frinj.core namespace, and given a shorter name in the frinj.calc namespace.
 
 ```
-Action            *       /       +       -      ^          =        <        >           1/  
-(ns frinj.core)   fj-mul  fj-div  fj-add  fj-sub fj-int-pow fj-equal fj-less  fj-greater  fj-inverse
-(ns frinj.calc)   f*      f_      f+      f-     f**        f=       f< (f<=) f> (f>=)
+Action            *       /       +       -      ^          =        < (<=)     > (>=)      1/  
+(ns frinj.core)   fj-mul  fj-div  fj-add  fj-sub fj-int-pow fj-equal fj-less    fj-greater  fj-inverse
+(ns frinj.calc)   fj*     fj_     fj+     fj-    fj**       fj=      fj< (fj<=) fj> (fj>=)
 ```
 
 ## fj
