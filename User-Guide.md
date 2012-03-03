@@ -32,6 +32,10 @@ So what if you want to add some values? Frinj has Clojure idiomatic functions fo
 
 * `(f= (fj :inches) (fj :meters) (fj :feet))`  false; inches, meters and feet are not the same
 
+The frinj operator will take normal numbers as parameters aswell and convert to unit-less fjv on the fly.
+
+`(f* (fj :pi) 10)`   gives 10*pi
+
 ## to
 
 The `:to` operator is quite limited, if you want to convert to more advanced types you need to use the `to` function.
@@ -52,7 +56,7 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
     (to :feet))
 ```
 
-## dates
+## Dates
 
 `fj` have a specific operator for expressing dates, `:#yyyy-MM-dd`. This will be converted to a value of units "s" representing the number of seconds since EPOC.
 
@@ -64,4 +68,10 @@ Finally there is a special function for transforming a the fjv back to a date st
 
 `(to-date (fj :#2001-06-30))`
 
-## implicit inversion
+## Implicit inversion
+
+Frinj will do implicit inversion when converting fjv's. 
+
+`(-> (fj 10 :hours :per :mile) (to :miles :per :hour))` gives 1/10.
+
+Other than in this simple case, the units must match when converting.
