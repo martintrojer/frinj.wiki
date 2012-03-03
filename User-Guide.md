@@ -2,7 +2,7 @@
 
 If you havn't looked at the [example calculations](https://github.com/martintrojer/frinj/blob/master/src/frinj/examples.clj) yet, start there. It will show the most common calculation patterns you might encounter.
 
-Frinj values (or numbers) are slightly different from normal Clojure ones. They also hold the a unit of measure. Frinj uses a defrecord called [fjv](https://github.com/martintrojer/frinj/blob/master/src/frinj/core.clj#L91) to represent the number + unit-of-measure data. All Frinj operator and converters operate on fjv-s. 
+Frinj values (or numbers) are slightly different from normal Clojure ones. They also hold the a unit of measure. Frinj uses a defrecord called [fjv](https://github.com/martintrojer/frinj/blob/master/src/frinj/core.clj#L91) to represent the number + unit-of-measure data. All Frinj operators and converters operate on fjv-s. 
 
 One of the main goals Frinj is to marry Clojure idiomatic calculations with the fluent syntax provided by Frink. To do thus, the frinj.calc namespace provides some helper functions to easilly build and convert fjv's. The main function for this purpose is simply called `fj`.
 
