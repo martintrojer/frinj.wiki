@@ -1,1 +1,7 @@
-todo
+Frinj shares the dataset for units, prefixes etc with [Frink](http://futureboy.us/frinkdocs/).
+
+It uses Frink's `unit.txt` file for building up it's own database. The `unit.txt` file is written in the Frink programming language, so Frinj contains a parser for (a subset) of that language. It can parse enough to slurp the file, with a few minor edits (search for the tag `<<Frinj edit>>` in the file for details.
+
+The database has to built up interactively as the date file is parsed since units and prefixes are defined as function of previous defined ones.
+
+This process is rather slow, so Frinj also comes with a pre-parsed version of it's database.
