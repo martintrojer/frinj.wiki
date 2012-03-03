@@ -18,7 +18,7 @@ All fjv's are always normalised to fundamental units to make it possible to add,
 
 # Prefixes
 
-Prefixes are units-less factors that are multiplied to the units. There are 2 kinds of prefixes, normal and standalone. A standalone prefix can be used as a unit where the normal ones alway prefix a unit name.
+Prefixes are units-less factors that are multiplied to the units. There are 2 kinds of prefixes, normal and standalone. A normal prefix can only "prefix" a unit name where-as standalone prefix can be used as both a prefix and a unit.
 
 * `:cm` is prefix c + unit m. Being 1/100 * m
 
