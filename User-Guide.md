@@ -25,7 +25,7 @@ You can also convert with `fj`:
 
 ## adding, dividing, comapring
 
-So what if you want to add some values? Frinj has Clojure idiomatic functions for add, sub, mul, div and compare of fjv's.
+So what if you want to add some values? Frinj has Clojure idiomatic functions for add, sub, mul, div, power and compare of fjv's.
 
 * `(f+ (fj 2 :inches) (fj :cm))` adds 2 inches and one cm
 * `(f_ (fj 25 :miles) (fj 2 :hours))` calculates a velocity
@@ -34,7 +34,24 @@ So what if you want to add some values? Frinj has Clojure idiomatic functions fo
 
 ## to
 
-The :to 
+The `:to` operator is quite limited, if you want to convert to more advanced types you need to use the `to` function.
 
-## to-date
- 
+`to` takes multiple parameters, the first is the fjv you want to convert from. The rest are a list operands (very much like one for `fj`. 
+
+```clj 
+;; If you took the matter in a teaspoon of water, and converted that to energy, how many gallons of gasoline would that equal?
+(-> (fj :teaspoon :water :c :c) (to :gallons :gasoline) str)
+```
+
+If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to)` but rather use the `to` function.
+
+```clj
+;; What if you knew that your floor could only support 2 tons? How deep could you fill the room with water?
+(-> (fj-div (fj 2 :tons)
+            (fj 10 :feet 12 :feet :water))
+    (to :feet))
+```
+
+## dates
+
+## implicit inversion
