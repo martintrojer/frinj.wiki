@@ -23,7 +23,7 @@ You can also convert with `fj`:
 
 * `(fj :cm :to :inch)` give the values of how much 1 cm is in inches
 
-## adding, dividing, comapring
+## adding, dividing, comparing
 
 So what if you want to add some values? Frinj has Clojure idiomatic functions for add, sub, mul, div, power and compare of fjv's.
 
