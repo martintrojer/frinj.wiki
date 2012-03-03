@@ -5,11 +5,3 @@ It uses Frink's [units.txt](https://github.com/martintrojer/frinj/blob/master/re
 The database has to built up interactively as the date file is parsed since units and prefixes are defined as function of previous defined ones.
 
 This process is rather slow, so Frinj also comes with a pre-parsed version of it's database.
-
-### Frink clone?
-
-Frinj was never intended to be a clone of Fink, and thus does not support the entire Frink language. But since it's a Clojure DSL, it doesn't have to! There was a couple of reasons I decided to create frinj; 
-
-* I wanted the power of frink but with Clojure idioms. 
-* Frink isn't open source. 
-* I wanted to have some fun.
