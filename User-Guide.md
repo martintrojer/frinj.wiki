@@ -8,7 +8,7 @@ One of the main goals Frinj is to marry Clojure idiomatic calculations with the 
 
 ## Operators
 
-Frinj comes with a standard set of operators for fjv's. The are implemented in the frinj.core namespace, and given a shorter name in the frinj.calc namespace.
+Frinj comes with a standard set of operators for fjv's. They are implemented in the frinj.core namespace, and given a shorter name in the frinj.calc namespace.
 
 ```
 Action            *       /       +       -      ^          =        < (<=)     > (>=)      1/  
