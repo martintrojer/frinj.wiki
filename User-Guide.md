@@ -13,7 +13,7 @@ Frinj comes with a standard set of operators for fjv's. They are implemented in 
 ```
 Action            *       /       +       -      ^          =         < (<=)     > (>=)      1/  
 (ns frinj.core)   fj-mul  fj-div  fj-add  fj-sub fj-int-pow fj-equal? fj-less?   fj-greater? fj-inverse
-(ns frinj.calc)   fj*     fj_     fj+     fj-    fj**       fj=       fj< (fj<=) fj> (fj>=)
+(ns frinj.calc)   fj*     fj_     fj+     fj-    fj**       fj=       fj< (fj<=) fj> (fj>=)  #(fj_ 1 %)
 ```
 
 ## fj
