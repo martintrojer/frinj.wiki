@@ -31,7 +31,7 @@ Please note the multiplication is implicit if not `:per` is used, so `(fj 10 :mi
 
 You can also convert with `fj`:
 
-* `(fj :cm :to :inch)` give the values of how much 1 cm is in inches
+* `(fj :cm :to :inch)` give the value of how much 1 cm is in inches
 
 ## adding, dividing, comparing
 
