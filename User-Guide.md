@@ -61,8 +61,8 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 
 ```clj
 ;; What if you knew that your floor could only support 2 tons? How deep could you fill the room with water?
-(-> (fj-div (fj 2 :tons)
-            (fj 10 :feet 12 :feet :water))
+(-> (fj_ (fj 2 :tons)
+         (fj 10 :feet 12 :feet :water))
     (to :feet))
 ```
 
