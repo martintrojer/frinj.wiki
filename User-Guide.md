@@ -37,14 +37,14 @@ You can also convert with `fj`:
 
 So what if you want to add some values? Frinj has Clojure idiomatic functions for add, sub, mul, div, power and compare of fjv's.
 
-* `(f+ (fj 2 :inches) (fj :cm))` adds 2 inches and one cm
-* `(f_ (fj 25 :miles) (fj 2 :hours))` divides, in this case calculates a velocity
+* `(fj+ (fj 2 :inches) (fj :cm))` adds 2 inches and one cm
+* `(fj_ (fj 25 :miles) (fj 2 :hours))` divides, in this case calculates a velocity
 
-* `(f= (fj :inches) (fj :meters) (fj :feet))`  false; inches, meters and feet are not the same
+* `(fj= (fj :inches) (fj :meters) (fj :feet))`  false; inches, meters and feet are not the same
 
 The frinj operator will take normal numbers as parameters aswell and convert to unit-less fjv on the fly.
 
-`(f* (fj :pi) 10)`   gives 10*pi
+`(fj* (fj :pi) 10)`   gives 10*pi
 
 ## to
 
@@ -70,7 +70,7 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 
 `fj` have a specific operator for expressing dates, `:#yyyy-MM-dd`. This will be converted to a value of units "s" representing the number of seconds since EPOC.
 
-`(f- (fj :#2001-06-30) (fj :#2000-12-31))` give the time delta between those two dates
+`(fj- (fj :#2001-06-30) (fj :#2000-12-31))` give the time delta between those two dates
 
 The operator `:#now` gives the current time.
 
