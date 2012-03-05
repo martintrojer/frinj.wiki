@@ -9,7 +9,7 @@ Frinj was never intended to be a clone of Fink, and thus does not support the en
 
 ### OMG, the examples are awesome and hilarious, you're a genius!
 
-Please note everything in `examples.clj` taken from Frink's genius [Sample Calculations page(http://futureboy.us/frinkdocs/#SampleCalculations). 
+Please note everything in `examples.clj` taken from Frink's genius [Sample Calculations Page](http://futureboy.us/frinkdocs/#SampleCalculations)
 
 Alan Eliasen (@aeliasen) deserves all the praise.
 
