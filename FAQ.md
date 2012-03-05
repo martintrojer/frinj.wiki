@@ -7,6 +7,12 @@ Frinj was never intended to be a clone of Fink, and thus does not support the en
 * Frink isn't open source. 
 * I wanted to have some fun.
 
+### OMG, the examples are awesome and hilarious, you're a genius!
+
+Please note everything in `examples.clj` taken from Frink's genius [Sample Calculations page(http://futureboy.us/frinkdocs/#SampleCalculations). 
+
+Alan Eliasen (@aeliasen) deserves all the praise.
+
 ### Why is there a clj file in resources/ ?
 
 The unit/prefix database is dynamic by it's nature. It's very easy to add new units and prefixes on the fly. The original Frink units file is "dynamic within itself" (units depend on previously defined ones etc).
