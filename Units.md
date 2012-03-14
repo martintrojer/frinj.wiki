@@ -16,6 +16,8 @@ All fjv's are always normalised to fundamental units to make it possible to add,
 * currency            USD   U.S. dollar
 ```
 
+It's worth pointing out that these fundamental units are configurable (see units.txt), i.e. not hardcoded.
+
 # Prefixes
 
 Prefixes are units-less factors that are multiplied to the units. There are 2 kinds of prefixes, normal and standalone. A normal prefix can only "prefix" a unit name where-as standalone prefix can be used as both a prefix and a unit.
