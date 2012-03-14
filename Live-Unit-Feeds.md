@@ -8,7 +8,7 @@ Currently Frinj comes with these unit feeds;
 
 * Currency Conversion
 
-Units uses the 3 letter ISO 4217 acronym
+Units uses the 3 letter ISO 4217 acronym (all capital)
 
 * Precious Metals
 
