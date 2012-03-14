@@ -22,5 +22,14 @@ Units uses the capitalised name; Aluminum, Copper, Lead etc...
 
 Units uses the capitalised name; Cotton, Cocoa, Sugar etc...
 
-[Some simple examples](https://gist.github.com/2036735)
+Some simple examples;
 
+```clj
+user=> (use 'frinj.repl)
+user=> (str (fj 10 :thousand :SEK :to :GBP))   ;; standard currency conversion
+"937.1075201531269 [dimensionless]"
+user=> (str (fj :Gold :per :Silver))           ;; Gold vs Silver price
+"49.95612708018155 [dimensionless]"
+user=> (str (fj :Milk))
+"0.3659673552268969 dollar kg^-1 [price_per_mass]"
+```
