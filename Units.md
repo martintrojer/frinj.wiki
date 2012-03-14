@@ -16,7 +16,7 @@ All fjv's are always normalised to fundamental units to make it possible to add,
 * currency            USD   U.S. dollar
 ```
 
-It's worth pointing out that these fundamental units are configurable (see units.txt), i.e. not hardcoded.
+It's worth pointing out that these fundamental units are configurable (see [units.txt](https://github.com/martintrojer/frinj/blob/master/resources/units.txt)), i.e. not hardcoded.
 
 # Prefixes
 
