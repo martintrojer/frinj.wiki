@@ -1,4 +1,4 @@
-Finj (0.1.4-SNAPSHOT) supports a macro for infix notation for calculations (in the frinj.infix namespace). This is works similar to the [$= macro in incanater](http://data-sorcery.org/2010/05/14/infix-math/).
+Finj (0.1.4-SNAPSHOT) supports a macro for infix notation for calculations (in the frinj.infix namespace). This is works similar to the [$= macro in incanater](http://data-sorcery.org/2010/05/14/infix-math/) but works in fjvs.
 
 So instead of doing `(fj_ 1 (fj :water))` you can do `($= 1 / (fj :water))`. 
 
