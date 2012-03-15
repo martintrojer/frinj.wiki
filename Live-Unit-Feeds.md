@@ -2,7 +2,7 @@ Frinj support live feeds of units and conversion factors for non-static units su
 
 The frinj.feeds namespace implements the utility functions shared by the different feeds (existing and future).
 
-The feeds share a single ScheduledThreadPoolExecutor on which they register functions to be called periodically. Feeds can be started and stopped individually and cancelled all together.
+The feeds share a single [ScheduledThreadPoolExecutor](https://github.com/martintrojer/frinj/blob/master/src/frinj/feeds.clj#L19) on which they register functions to be called periodically. Feeds can be started and stopped individually and cancelled all together.
 
 Currently Frinj comes with these unit feeds;
 
