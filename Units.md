@@ -23,11 +23,14 @@ It's worth pointing out that these fundamental units are configurable (see [unit
 Prefixes are units-less factors that are multiplied to the units. There are 2 kinds of prefixes, normal and standalone. A normal prefix can only "prefix" a unit name where-as standalone prefix can be used as both a prefix and a unit.
 
 * `(fj :cm)` is prefix c + unit m. Being 1/100 * m
+* `(fj :c)` is the speed of light (299792458 m/s)
+* `(fj :m)` is unit m
 * `(fj :kilo)` is a standalone prefix of value 1000
 * `(fj :kilobit)` is 1000 of unit bits
-* `(fj :c)` is the speed of light (299792458 m/s)
 
-Note that only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-centi-meter
+Frinj tries to pick the longest prefix name that results in a valid prefix + unit combination. If no valid combination is found, frinj will treat the input as a new unit.
+
+Only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-centi-meter.
 
 # Units
 
