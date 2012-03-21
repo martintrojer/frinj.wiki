@@ -32,6 +32,6 @@ Frinj tries to pick the longest prefix name that results in a valid prefix + uni
 
 Only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-centi-meter.
 
-# Units
+# Plurals
 
 Most of the units come in both singular and plural form. So `:meter` and `:meters` is the same.
