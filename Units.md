@@ -23,11 +23,11 @@ It's worth pointing out that these fundamental units are configurable (see [unit
 Prefixes are units-less factors that are multiplied to the units. There are 2 kinds of prefixes, normal and standalone. A normal prefix can only "prefix" a unit name where-as standalone prefix can be used as both a prefix and a unit.
 
 * `:cm` is prefix c + unit m. Being 1/100 * m
-
+* `:c` is the speed of light (299792458 m/s)
 * `:kilo` is a standalone prefix of value 1000
 * `:kilobit` is 1000 of unit bits
 
-Note that only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-cent-meter
+Note that only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter, but the unit called `ccm`. `(fj :centi :cm)` is a centi-centi-meter
 
 # Units
 
