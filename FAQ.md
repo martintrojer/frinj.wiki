@@ -15,7 +15,7 @@ Alan Eliasen (@aeliasen) deserves all the praise.
 
 ### Is Frinj a Clojure wrapper over the Frink jar?
 
-No, Frinj is a completely self contained, and only depends on clojure itself. See [project.clj] (https://github.com/martintrojer/frinj/blob/master/project.clj) for details.
+No, Frinj is completely self contained, and only depends on clojure itself. See [project.clj] (https://github.com/martintrojer/frinj/blob/master/project.clj) for details.
 
 ### Why is there a clj file in resources/ ?
 
