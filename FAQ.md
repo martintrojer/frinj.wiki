@@ -13,6 +13,10 @@ Please note that all calculations in `examples.clj` are taken from Frink's [Samp
 
 Alan Eliasen (@aeliasen) deserves all the praise.
 
+### Is this a Clojure wrapper over the drink jar?
+
+No, Frinj is a completely self contained, and only depends on clojure itself. See [project.clj] (https://github.com/martintrojer/frinj/blob/master/project.clj) for details.
+
 ### Why is there a clj file in resources/ ?
 
 The unit/prefix database is dynamic by it's nature. It's very easy to add new units and prefixes on the fly. The original Frink units file is "dynamic within itself" (units depend on previously defined ones etc).
