@@ -19,7 +19,7 @@ No, Frinj is completely self contained, and only depends on clojure itself. See 
 
 ### Why is there a clj file in resources/ ?
 
-The unit/prefix database is dynamic by it's nature. It's very easy to add new units and prefixes on the fly. The original Frink units file is "dynamic within itself" (units depend on previously defined ones etc).
+The unit/prefix database is dynamic by it's nature. It's very easy to add new units and prefixes on the fly. The original Frink units file is incrementally built up (units depend on previously defined ones etc).
 
 When Frinj starts, it reads the unit.clj file to set up the default set of units. You can easily reset back to this state if you happen to write over some units etc with (frinj.calc.frinj-init!).
 
