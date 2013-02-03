@@ -13,7 +13,7 @@ Please note that all calculations in `examples.clj` are taken from Frink's [Samp
 
 Alan Eliasen (@aeliasen) deserves all the praise.
 
-### Is this a Clojure wrapper over the drink jar?
+### Is Frinj a Clojure wrapper over the Frink jar?
 
 No, Frinj is a completely self contained, and only depends on clojure itself. See [project.clj] (https://github.com/martintrojer/frinj/blob/master/project.clj) for details.
 
