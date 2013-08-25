@@ -69,7 +69,7 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 
 There are 2 function to search the units database.
 
-### fund-units
+### find-units
 Takes a string and returns a sequence of results
 
 ```clojure
@@ -84,6 +84,20 @@ user> (pprint (find-units "moo"))
  ["moonmass" {:v 7.3483E22, :u {"kg" 1}}]
  ["smoots" {:v 8509/5000, :u {"m" 1}}]
  ["smoot" {:v 8509/5000, :u {"m" 1}}])
+nil
+```
+### find-fundamentals
+Takes a string and returns a sequence of results
+
+```clojure
+user> (pprint (find-fundamentals "mass"))
+(["concentration_by_mass" {"mol" 1, "kg" -1}]
+ ["price_per_mass" {"kg" -1, "dollar" 1}]
+ ["reciprocal_linear_mass_density" {"kg" -1, "m" 1}]
+ ["mass" {"kg" 1}]
+ ["linear_mass_density" {"m" -1, "kg" 1}]
+ ["molar_mass" {"mol" -1, "kg" 1}]
+ ["mass_density" {"kg" 1, "m" -3}])
 nil
 ```
 
