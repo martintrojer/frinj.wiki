@@ -118,3 +118,11 @@ Frinj will do implicit inversion when converting fjv's.
 `(-> (fj 10 :hours :per :mile) (to :miles :per :hour))` gives 1/10.
 
 Other than in this simple case, the units must match when converting.
+
+## `(override-operators!)`
+
+If you're starting on a Frinj REPL session, consider running the function `(override-operators!)`.
+
+This will override clojure built in `+`, `-` etc operators with `fj+`, `fj-` etc. This will in effect make all REPL operations have units. 
+
+It also makes fjv print nicely.
