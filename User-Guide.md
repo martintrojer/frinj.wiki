@@ -65,6 +65,26 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
          (fj 10 :feet 12 :feet :water))
     (to :feet))
 ```
+## Finding units / fundamentals
+
+There are 2 function to search the units database.
+
+`find-units` -- takes a string and returns a sequence of results
+
+``clojure
+user> (pprint (find-units "moo"))
+(["moonlum" {:v 2500, :u {"m" -2, "cd" 1}}]
+ ["moongravitys" {:v 1.62, :u {"s" -2, "m" 1}}]
+ ["moondist" {:v 3.844E8, :u {"m" 1}}]
+ ["moondists" {:v 3.844E8, :u {"m" 1}}]
+ ["moongravity" {:v 1.62, :u {"s" -2, "m" 1}}]
+ ["moonlums" {:v 2500, :u {"m" -2, "cd" 1}}]
+ ["moonradius" {:v 1738000, :u {"m" 1}}]
+ ["moonmass" {:v 7.3483E22, :u {"kg" 1}}]
+ ["smoots" {:v 8509/5000, :u {"m" 1}}]
+ ["smoot" {:v 8509/5000, :u {"m" 1}}])
+nil
+```
 
 ## Dates
 
