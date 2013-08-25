@@ -1,20 +1,18 @@
 # Using the Calculator
 
-If you havn't looked at the [example calculations](https://github.com/martintrojer/frinj/blob/master/src/frinj/examples.clj) yet, start there. It will show the most common calculation patterns you might encounter.
+If you haven't looked at the [example calculations](https://github.com/martintrojer/frinj/blob/master/src/frinj/examples.clj) yet, start there. It will show the most common calculation patterns you might encounter.
 
 Frinj values (or numbers) are slightly different from normal Clojure ones. They also hold the a unit of measure. Frinj uses a defrecord called [fjv](https://github.com/martintrojer/frinj/blob/master/src/frinj/core.clj#L91) to represent the number + unit-of-measure data. All Frinj operators and converters operate on fjv-s. 
 
-One of the main goals Frinj is to marry Clojure idiomatic calculations with the fluent syntax provided by Frink. To do this, the frinj.calc namespace provides some helper functions to easilly build and convert fjv's. The main function for this purpose is simply called `fj`.
+One of the main goals Frinj is to marry Clojure idiomatic calculations with the fluent syntax provided by Frink. To do this, the frinj.calc namespace provides some helper functions to easily build and convert fjv's. The main function for this purpose is simply called `fj`.
 
 ## Operators
 
-Frinj comes with a standard set of operators for fjv's. They are implemented in the frinj.core namespace, and given a shorter name in the frinj.calc namespace.
+Frinj comes with a standard set of operators for fjv's. 
 
-```
-Action            *       /       +       -      ^          =         < (<=)     > (>=)      1/  
-(ns frinj.core)   fj-mul  fj-div  fj-add  fj-sub fj-int-pow fj-equal? fj-less?   fj-greater? fj-inverse
-(ns frinj.calc)   fj*     fj_     fj+     fj-    fj**       fj=       fj< (fj<=) fj> (fj>=)  #(fj_ 1 %)
-```
+`fj*`, `fj_`, `fj+`, `fj-`, `fj**`, `fj=`, `fj<`, `(fj<=)`, `fj>`, `(fj>=)`
+
+Please note that these operators also work on normal Clojure numbers.
 
 ## fj
 
@@ -67,7 +65,7 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 ```
 ## Finding units / fundamentals
 
-There are 2 function to search the units database.
+There are 2 functions to search the units database.
 
 ### find-units
 Takes a string and returns a sequence of results
