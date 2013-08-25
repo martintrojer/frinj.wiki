@@ -69,9 +69,10 @@ If you want to convert the result of a f+, f* etc you cannot do it with `(fj :to
 
 There are 2 function to search the units database.
 
-`find-units` -- takes a string and returns a sequence of results
+### fund-units
+Takes a string and returns a sequence of results
 
-``clojure
+```clojure
 user> (pprint (find-units "moo"))
 (["moonlum" {:v 2500, :u {"m" -2, "cd" 1}}]
  ["moongravitys" {:v 1.62, :u {"s" -2, "m" 1}}]
