@@ -35,3 +35,39 @@ Only one prefix can by used before a unit name; `:ccm` is not centi-centi-meter,
 # Plurals
 
 Most of the units come in both singular and plural form. So `:meter` and `:meters` is the same.
+
+# Finding units / fundamentals
+
+There are 2 functions to search the units database.
+
+## find-units
+Takes a string and returns a sequence of results
+
+```clojure
+user> (pprint (find-units "moo"))
+(["moonlum" {:v 2500, :u {"m" -2, "cd" 1}}]
+ ["moongravitys" {:v 1.62, :u {"s" -2, "m" 1}}]
+ ["moondist" {:v 3.844E8, :u {"m" 1}}]
+ ["moondists" {:v 3.844E8, :u {"m" 1}}]
+ ["moongravity" {:v 1.62, :u {"s" -2, "m" 1}}]
+ ["moonlums" {:v 2500, :u {"m" -2, "cd" 1}}]
+ ["moonradius" {:v 1738000, :u {"m" 1}}]
+ ["moonmass" {:v 7.3483E22, :u {"kg" 1}}]
+ ["smoots" {:v 8509/5000, :u {"m" 1}}]
+ ["smoot" {:v 8509/5000, :u {"m" 1}}])
+nil
+```
+## find-fundamentals
+Takes a string and returns a sequence of results
+
+```clojure
+user> (pprint (find-fundamentals "mass"))
+(["concentration_by_mass" {"mol" 1, "kg" -1}]
+ ["price_per_mass" {"kg" -1, "dollar" 1}]
+ ["reciprocal_linear_mass_density" {"kg" -1, "m" 1}]
+ ["mass" {"kg" 1}]
+ ["linear_mass_density" {"m" -1, "kg" 1}]
+ ["molar_mass" {"mol" -1, "kg" 1}]
+ ["mass_density" {"kg" 1, "m" -3}])
+nil
+```
