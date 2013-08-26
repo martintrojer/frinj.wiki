@@ -56,12 +56,13 @@ user> (clojure.pprint/print-table (find-units "moon"))
 |     moonlums | 2500 cd m^-2 [illuminance] |
 |   moonradius |         1738000 m [length] |
 |     moonmass |        7.3483E22 kg [mass] |
-nil```
+nil
+```
 ## find-fundamentals
 Takes a string and returns a sequence of results
 
 ```clojure
-user> (print-table (find-fundamentals "mass"))
+user> (clojure.pprint/print-table (find-fundamentals "mass"))
 
 |                          :name |                 :unit |
 |--------------------------------+-----------------------|
@@ -72,4 +73,5 @@ user> (print-table (find-fundamentals "mass"))
 |            linear_mass_density |      {"m" -1, "kg" 1} |
 |                     molar_mass |    {"mol" -1, "kg" 1} |
 |                   mass_density |      {"kg" 1, "m" -3} |
-nil```
+nil
+```
