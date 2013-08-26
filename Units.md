@@ -44,30 +44,32 @@ There are 2 functions to search the units database.
 Takes a string and returns a sequence of results
 
 ```clojure
-user> (pprint (find-units "moo"))
-(["moonlum" {:v 2500, :u {"m" -2, "cd" 1}}]
- ["moongravitys" {:v 1.62, :u {"s" -2, "m" 1}}]
- ["moondist" {:v 3.844E8, :u {"m" 1}}]
- ["moondists" {:v 3.844E8, :u {"m" 1}}]
- ["moongravity" {:v 1.62, :u {"s" -2, "m" 1}}]
- ["moonlums" {:v 2500, :u {"m" -2, "cd" 1}}]
- ["moonradius" {:v 1738000, :u {"m" 1}}]
- ["moonmass" {:v 7.3483E22, :u {"kg" 1}}]
- ["smoots" {:v 8509/5000, :u {"m" 1}}]
- ["smoot" {:v 8509/5000, :u {"m" 1}}])
-nil
-```
+user> (clojure.pprint/print-table (find-units "moon"))
+
+|        :name |                      :unit |
+|--------------+----------------------------|
+|      moonlum | 2500 cd m^-2 [illuminance] |
+| moongravitys | 1.62 m s^-2 [acceleration] |
+|     moondist |         3.844E8 m [length] |
+|    moondists |         3.844E8 m [length] |
+|  moongravity | 1.62 m s^-2 [acceleration] |
+|     moonlums | 2500 cd m^-2 [illuminance] |
+|   moonradius |         1738000 m [length] |
+|     moonmass |        7.3483E22 kg [mass] |
+nil```
 ## find-fundamentals
 Takes a string and returns a sequence of results
 
 ```clojure
-user> (pprint (find-fundamentals "mass"))
-(["concentration_by_mass" {"mol" 1, "kg" -1}]
- ["price_per_mass" {"kg" -1, "dollar" 1}]
- ["reciprocal_linear_mass_density" {"kg" -1, "m" 1}]
- ["mass" {"kg" 1}]
- ["linear_mass_density" {"m" -1, "kg" 1}]
- ["molar_mass" {"mol" -1, "kg" 1}]
- ["mass_density" {"kg" 1, "m" -3}])
-nil
-```
+user> (print-table (find-fundamentals "mass"))
+
+|                          :name |                 :unit |
+|--------------------------------+-----------------------|
+|          concentration_by_mass |    {"mol" 1, "kg" -1} |
+|                 price_per_mass | {"kg" -1, "dollar" 1} |
+| reciprocal_linear_mass_density |      {"kg" -1, "m" 1} |
+|                           mass |              {"kg" 1} |
+|            linear_mass_density |      {"m" -1, "kg" 1} |
+|                     molar_mass |    {"mol" -1, "kg" 1} |
+|                   mass_density |      {"kg" 1, "m" -3} |
+nil```
