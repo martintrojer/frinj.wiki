@@ -1,4 +1,6 @@
-## Setup
+Frinj can run on both the JVM and JS runtimes. The main differences are explained here.
+
+## Setup the Unit Database
 Frinj needs to be set up with the unit database. This is simple in the Clojure/JVM case where `(frinj-init!)` just reads a resource from the .jar file.
 
 Frinj comes with an [example](https://github.com/martintrojer/frinj/blob/master/examples/node/example.clj) on how to do this in [NodeJS](http://nodejs.org/), using the provided `frinj.node` namespace.
@@ -18,7 +20,7 @@ Frinj comes with an [example](https://github.com/martintrojer/frinj/blob/master/
 
 In this case `frinj-init` takes a parameter with the name of the units file.
 
-## Differences
+## Other Differences
 
 * No support live unit feeds
 * No support for infix calculations
