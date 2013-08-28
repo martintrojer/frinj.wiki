@@ -1,8 +1,8 @@
 Welcome to the Frinj wiki!
 
 * [[User Guide]]
-* [[ClojureScript]]
 * [[Units]]
+* [[ClojureScript]]
 * [[Live Unit Feeds]]
 * [[Infix notation]]
 * [[Parser]]
