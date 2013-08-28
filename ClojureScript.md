@@ -22,7 +22,7 @@ In this case `frinj-init` takes a parameter with the name of the units file.
 
 ### Browser
 
-In a browser scenario the `units.edn` file can be served and read in a similar fashion.
+In a browser scenario the `units.edn` file can be served and read in a similar fashion. An example will be provided soon.
 
 ## Other Differences
 
