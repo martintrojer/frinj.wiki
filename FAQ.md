@@ -27,4 +27,4 @@ Keeping it dynamic also allow to feed new units continuously into frinj from onl
 
 ### Some metal prices are missing
 
-Currency, metal prices etc. are fed into Frinj via [[Live Unit Feeds]]. If the communication with those services are interrupted some units might be missing (or stale!)
+Currency, metal prices etc are fed into Frinj via [[Live Unit Feeds]]. If the communication with those services are interrupted some units might be missing (or stale!)
