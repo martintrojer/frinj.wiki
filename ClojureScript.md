@@ -33,3 +33,7 @@ In a browser scenario the `units.edn` file can be served and read in a similar f
 ## Advanced compilation
 
 The `frinj.node` namespace uses some functions in the node.js `fs` module. In order for this to work when using advanced compilation mode, you need to add the [externs.js](https://github.com/martintrojer/frinj/blob/master/examples/node/externs.js) file to your [cljsbuild configuration](https://github.com/martintrojer/frinj/blob/master/project.clj#L21).
+
+## Compilation warnings
+
+When compiling the `parser.cljs` file a number of warnings are issue by the compiler. These can be safely ignored and will be fixed in a future release.
