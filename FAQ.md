@@ -24,3 +24,7 @@ The unit/prefix database is dynamic by it's nature. It's very easy to add new un
 When Frinj starts, it reads the unit.clj file to set up the default set of units. You can easily reset back to this state if you happen to write over some units etc with (frinj.calc.frinj-init!).
 
 Keeping it dynamic also allow to feed new units continuously into frinj from online sources (such as currency conversion factors) etc. 
+
+### Some metal prices are missing
+
+Currency, metal prices etc. are fed into Frinj via [[Live Unit Feeds]]. If the communication with those services are interrupted some units might be missing (or stale!)
