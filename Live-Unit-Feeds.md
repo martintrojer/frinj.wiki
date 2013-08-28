@@ -22,7 +22,7 @@ Units uses the capitalised name; Aluminum, Copper, Lead etc...
 
 Units uses the capitalised name; Cotton, Cocoa, Sugar etc...
 
-Some simple examples;
+### Examples
 
 ```clj
 user=> (use 'frinj.repl)
