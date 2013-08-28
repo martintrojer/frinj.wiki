@@ -17,7 +17,7 @@ Alan Eliasen (@aeliasen) deserves all the praise.
 
 No, Frinj is completely self contained, and only depends on clojure itself. See [project.clj] (https://github.com/martintrojer/frinj/blob/master/project.clj) for details.
 
-### Why is there a clj file in resources/ ?
+### Why is there a edn file in resources/ ?
 
 The unit/prefix database is dynamic by it's nature. It's very easy to add new units and prefixes on the fly. The original Frink units file is incrementally built up (units depend on previously defined ones etc).
 
